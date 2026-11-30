@@ -26,6 +26,6 @@ class ContactControllerTest extends WebTestCase
             'form[message]' => 'Test message',
         ]);
 
-        $this->assertResponseRedirects('/contact/success');
+        $this->assertResponseRedirects('/');
     }
 }
