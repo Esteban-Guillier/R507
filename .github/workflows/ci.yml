@@ -61,7 +61,7 @@ jobs:
             file: ./coverage.xml
 
       - name: PHPStan Static Analysis
-        run: vendor/bin/phpstan analyse ./
+        run: vendor/bin/phpstan analyse
       
       - name: PHP CS Fixer
         run: vendor/bin/php-cs-fixer fix --dry-run --diff
