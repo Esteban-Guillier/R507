@@ -61,4 +61,4 @@ jobs:
             file: ./coverage.xml
 
       - name: PHPStan Static Analysis
-        run: vendor/bin/phpstan analyse
+        run: vendor/bin/phpstan analyse ./
